@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:A.Tribhuvan ** | | **Reg. No.:26012417** | |
+| Name:A.Tribhuvan  | | **Reg. No.:26012417** | |
 |---|---|---|---|
 | **Date:29/11/26** | | **Batch / Section:26ODJ166** | |
 
